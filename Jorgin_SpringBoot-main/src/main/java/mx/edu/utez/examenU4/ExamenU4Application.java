@@ -1,0 +1,13 @@
+package mx.edu.utez.examenU4;
+
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+
+@SpringBootApplication
+public class ExamenU4Application {
+
+	public static void main(String[] args) {
+		SpringApplication.run(ExamenU4Application.class, args);
+	}
+
+}
